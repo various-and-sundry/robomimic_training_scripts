@@ -74,7 +74,7 @@ config.algo.optim_params.policy.learning_rate.initial = 1e-4    # learning rate
 config.algo.optim_params.policy.regularization.L2 = 0.00       # no L2 regularization
 config.algo.gmm.enabled = True                   # use Gaussian Mixture Model policy
 config.algo.gmm.num_modes = 5                    # 5 GMM modes
-config.algo.gmm.min_std = 0.01                 # minimum std from network
+config.algo.gmm.min_std = 0.0001                 # minimum std from network
 config.algo.gmm.std_activation = "softplus"      # activation for std output
 config.algo.gmm.low_noise_eval = True            # use low noise at test time
 
